@@ -14,8 +14,6 @@ I build compilers and GPU kernels. In [**LatticeIR**](https://github.com/Eljo-M/
 
 ### Open source
 
-I submitted these patches for review.
-
 - **[Meta · Faiss](https://github.com/facebookresearch/faiss/pull/6204)** — Give each OpenMP worker its own buffer for parallel vector decoding.
 - **[Google DeepMind · Optax](https://github.com/google-deepmind/optax/pull/1976)** — Preserve small differences between large integer costs in two assignment solvers.
 - **[Microsoft · ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/35017)** — Prevent CUDA quantization overflow and test packed 4-bit output.
