@@ -1,21 +1,24 @@
 ![Eljo Mustafaj — Machine learning systems, GPU kernels, compilers and numerical computing](assets/header.svg)
 
-I build compilers and GPU kernels. In [AXIOM](https://github.com/Eljo-M/axiom), I traced a 16-bit arithmetic error to one input pair and checked the fix against a C reference across 24 GPU programs.
-
-### Selected pull requests
+I build compilers and GPU kernels. In [**LatticeIR**](https://github.com/Eljo-M/latticeir), I fused a multiply-add and a second bias into one GPU launch while preserving the rounding step between them.
 
 <p align="center">
-  <a href="https://github.com/facebookresearch/faiss/pull/6204"><img width="418" src="assets/faiss.svg" alt="Meta Faiss #6204. Giving each OpenMP worker its own decoding buffer reduced mismatched batches from 144 of 144 to zero in a local test."></a>
-  <a href="https://github.com/prometheus/prometheus/pull/21060"><img width="418" src="assets/prometheus.svg" alt="Prometheus #21060. Reusing the offset buffer cut allocations per label lookup from 1,026 to 3 in a local benchmark."></a>
+  <a href="https://github.com/Eljo-M/latticeir"><img width="418" src="assets/latticeir.svg" alt="LatticeIR. Two GPU launches combined into one with FP32 rounding checked on 29 shapes."></a>
+  <a href="https://github.com/Eljo-M/continuum"><img width="418" src="assets/continuum.svg" alt="CONTINUUM. Four-bit weight packing reduced parameter storage by about 85% on two classifiers."></a>
 </p>
 
-- **[Google DeepMind · Optax](https://github.com/google-deepmind/optax/pull/1976)** — Preserved small differences between large integer costs in two assignment solvers so rounding wouldn’t change which pairs they chose.
-- **[Microsoft · ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/35017)** — Fixed zero-point overflow in CUDA quantization and tested extreme values, NaNs and packed 4-bit output.
-- **[NVIDIA · CCCL](https://github.com/NVIDIA/cccl/pull/13589)** — Used the x86-64 `PDEP` instruction for `bit_expand` on CPUs with BMI2. All 24 GCC and Clang test configurations passed locally.
-- **[PyTorch · TensorDict](https://github.com/pytorch/tensordict/pull/4340)** — Proposed support for `unbiased=` in `torch.var` and `torch.std`. The maintainer [credited my proposal in the merged fix](https://github.com/pytorch/tensordict/pull/4345).
+- **[LatticeIR benchmarks](https://github.com/Eljo-M/latticeir/blob/main/project/PAIR.md)** — Across eight shapes on an RTX 5060 Laptop GPU, two separate calls took 1.21–1.94× as long as the combined call, including validation and synchronization.
+- **[CONTINUUM experiments](https://github.com/Eljo-M/continuum/blob/main/project/SCALING.md)** — Tested four-bit weights on 8,192 held-out positions. The largest accuracy drop was 0.22 percentage points. Dense FP32 CUDA Graphs still had higher throughput.
+- **[KernelBench-RL](https://github.com/Eljo-M/kernelbench-rl)** — Adapted a 7B model with LoRA on an 8 GB laptop GPU and verified two generated Triton kernels against reference implementations.
+- **[AXIOM](https://github.com/Eljo-M/axiom)** — Traced a 16-bit arithmetic mismatch to one input pair and checked a wider sum against a C reference across 24 GPU programs.
 
-### Selected projects
+### Open source
 
-- **[LatticeIR](https://github.com/Eljo-M/latticeir)** — A Rust compiler that fuses GPU row operations while preserving intermediate FP32 rounding.
-- **[KernelBench-RL](https://github.com/Eljo-M/kernelbench-rl)** — Two Triton kernel case studies with reproducible correctness checks on an 8 GB laptop GPU.
-- **[CONTINUUM](https://github.com/Eljo-M/continuum)** — Packed weights into four bits and measured the tradeoffs. Two classifiers used **85% fewer parameter bytes**.
+I submitted these patches for review.
+
+- **[Meta · Faiss](https://github.com/facebookresearch/faiss/pull/6204)** — Give each OpenMP worker its own buffer for parallel vector decoding.
+- **[Google DeepMind · Optax](https://github.com/google-deepmind/optax/pull/1976)** — Preserve small differences between large integer costs in two assignment solvers.
+- **[Microsoft · ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/35017)** — Prevent CUDA quantization overflow and test packed 4-bit output.
+- **[NVIDIA · CCCL](https://github.com/NVIDIA/cccl/pull/13589)** — Use the x86-64 `PDEP` instruction for `bit_expand` on CPUs with BMI2.
+- **[Prometheus](https://github.com/prometheus/prometheus/pull/21060)** — Reuse a buffer to reduce allocations during label lookups.
+- **[PyTorch · TensorDict](https://github.com/pytorch/tensordict/pull/4340)** — Proposed support for `unbiased=` in `torch.var` and `torch.std`. The maintainer [credited my proposal in their merged fix](https://github.com/pytorch/tensordict/pull/4345).

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="224" viewBox="0 0 540 224" role="img" aria-labelledby="t d">
+  <title id="t">CONTINUUM</title>
+  <desc id="d">Four-bit weights reduced parameter storage by about 85% on each of two classifiers.</desc>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".35"><stop stop-color="#12132b"/><stop offset="1" stop-color="#0c1021"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#34265b"/><stop offset="1" stop-color="#34265b" stop-opacity="0"/></radialGradient>
+    <clipPath id="mask"><rect width="540" height="224" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#mask)">
+    <rect width="540" height="224" fill="url(#field)"/>
+    <ellipse cx="456" cy="118" rx="215" ry="204" fill="url(#light)"/>
+    <path d="M23 40c1-13 11-18 18-4s16 9 14-3c-2-10-11-6-17 5s-16 11-15 2Z" stroke="#c6aeff" stroke-width="3.3" stroke-linejoin="round" fill="none"/>
+    <path d="M495 46l17-17m-16 0h16v16" stroke="#c6aeff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="67" y="45" font-size="24" font-weight="700" fill="#f7f9ff">CONTINUUM</text>
+      <text x="471" y="43" text-anchor="end" font-size="16.5" letter-spacing="1.2" font-family="Consolas, 'Liberation Mono', monospace" fill="#c6aeff">PYTORCH  /  TRITON</text>
+      <text x="25" y="115" font-size="50" font-weight="700" fill="#c6aeff" letter-spacing="-1.5">85%</text>
+      <text x="28" y="148" font-size="21" fill="#e8ecfd">less parameter storage</text>
+      <path d="M28 170H512" stroke="#7255ad" stroke-opacity=".82"/>
+      <text x="28" y="201" font-size="19" fill="#c7d0e7">Four-bit weights tested on two classifiers</text>
+    </g>
+    <g transform="translate(376 81)">
+      <g stroke="#746299" stroke-width="1.2" stroke-opacity=".75" fill="#24203f"><rect x="0" y="0" rx="2.5" width="21" height="14" style="fill:#c9b5ff;stroke:#e0d4ff"/><rect x="27" y="0" rx="2.5" width="21" height="14" style="fill:#c9b5ff;stroke:#e0d4ff"/><rect x="54" y="0" rx="2.5" width="21" height="14" style="fill:#c9b5ff;stroke:#e0d4ff"/><rect x="81" y="0" rx="2.5" width="21" height="14"/><rect x="108" y="0" rx="2.5" width="21" height="14"/><rect x="0" y="20" rx="2.5" width="21" height="14"/><rect x="27" y="20" rx="2.5" width="21" height="14"/><rect x="54" y="20" rx="2.5" width="21" height="14"/><rect x="81" y="20" rx="2.5" width="21" height="14"/><rect x="108" y="20" rx="2.5" width="21" height="14"/><rect x="0" y="40" rx="2.5" width="21" height="14"/><rect x="27" y="40" rx="2.5" width="21" height="14"/><rect x="54" y="40" rx="2.5" width="21" height="14"/><rect x="81" y="40" rx="2.5" width="21" height="14"/><rect x="108" y="40" rx="2.5" width="21" height="14"/><rect x="0" y="60" rx="2.5" width="21" height="14"/><rect x="27" y="60" rx="2.5" width="21" height="14"/><rect x="54" y="60" rx="2.5" width="21" height="14"/><rect x="81" y="60" rx="2.5" width="21" height="14"/><rect x="108" y="60" rx="2.5" width="21" height="14"/></g>
+    </g>
+  </g>
+  <rect x=".85" y=".85" width="538.3" height="222.3" rx="18" stroke="#7255ad" stroke-width="1.7" fill="none"/>
+</svg>
