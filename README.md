@@ -1,15 +1,16 @@
-![Eljo Mustafaj — Machine learning systems, GPU kernels, compilers and numerical computing](assets/header.svg)
+![Eljo Mustafaj — AI infrastructure, GPU kernels, compilers and AI agents](assets/header.svg)
 
-I build compilers and GPU kernels. In [**LatticeIR**](https://github.com/Eljo-M/latticeir), I fused a multiply-add and a second bias into one GPU launch while preserving the rounding step between them.
+I build compilers, write GPU kernels and run teams of AI agents on a single machine.
 
 <p align="center">
-  <a href="https://github.com/Eljo-M/latticeir"><img width="418" src="assets/latticeir.svg" alt="LatticeIR. Two GPU launches combined into one with FP32 rounding checked on 29 shapes."></a>
-  <a href="https://github.com/Eljo-M/continuum"><img width="418" src="assets/continuum.svg" alt="CONTINUUM. Four-bit weight packing reduced parameter storage by about 85% on two classifiers."></a>
+  <a href="https://github.com/Eljo-M/latticeir"><img width="418" src="assets/latticeir.svg" alt="LatticeIR. More than 185 million FP32 output comparisons across repeated GPU calls, with zero mismatches."></a>
+  <a href="https://github.com/Eljo-M/continuum"><img width="418" src="assets/continuum.svg" alt="CONTINUUM. Four-bit weight packing cut parameter storage for a 5.28 million parameter model from 21.12 MB to 3.10 MB."></a>
 </p>
 
-- **[LatticeIR benchmarks](https://github.com/Eljo-M/latticeir/blob/main/project/PAIR.md)** — Across eight shapes on an RTX 5060 Laptop GPU, two separate calls took 1.21–1.94× as long as the combined call, including validation and synchronization.
-- **[CONTINUUM experiments](https://github.com/Eljo-M/continuum/blob/main/project/SCALING.md)** — Tested four-bit weights on 8,192 held-out positions. The largest accuracy drop was 0.22 percentage points. Dense FP32 CUDA Graphs still had higher throughput.
-- **[KernelBench-RL](https://github.com/Eljo-M/kernelbench-rl)** — Adapted a 7B model with LoRA on an 8 GB laptop GPU and verified two generated Triton kernels against reference implementations.
+- **[LatticeIR](https://github.com/Eljo-M/latticeir/blob/main/project/PAIR.md)** — Fused two operations into one GPU launch while preserving FP32 rounding. Across eight shapes on an RTX 5060 Laptop GPU, separate calls took 1.21–1.94× as long, including validation and synchronization.
+- **[CONTINUUM](https://github.com/Eljo-M/continuum/blob/main/project/SCALING.md)** — Packed weights for two classifiers, saving 85% of parameter storage. Accuracy fell by at most 0.22 percentage points across the held-out datasets. Dense FP32 CUDA Graphs still ran faster.
+- **[KernelBench-RL](https://github.com/Eljo-M/kernelbench-rl)** — Adapted a 7B model with LoRA on an 8 GB GPU. [Explore two generated Triton kernels](https://eljo-m.github.io/kernelbench-rl/) and compare their outputs with the references.
+- **[SwarmOS](https://github.com/Eljo-M/swarmos)** — Built a [Go scheduler and C++ execution kernel](https://github.com/Eljo-M/swarmos/blob/main/ARCHITECTURE.md) for local agents. The 44-event replay shows why a claim can remain disputed even when every task succeeds.
 - **[AXIOM](https://github.com/Eljo-M/axiom)** — Traced a 16-bit arithmetic mismatch to one input pair and checked a wider sum against a C reference across 24 GPU programs.
 
 ### Open source

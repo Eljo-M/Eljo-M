@@ -1,34 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="224" viewBox="0 0 540 224" role="img" aria-labelledby="t d">
-  <title id="t">LatticeIR</title>
-  <desc id="d">Two GPU launches combined into one while retaining the intermediate FP32 rounding.</desc>
-  <defs>
-    <linearGradient id="field" x2="1" y2=".35"><stop stop-color="#0a182b"/><stop offset="1" stop-color="#0c1021"/></linearGradient>
-    <radialGradient id="light"><stop stop-color="#15385c"/><stop offset="1" stop-color="#15385c" stop-opacity="0"/></radialGradient>
-    <clipPath id="mask"><rect width="540" height="224" rx="19"/></clipPath>
-  </defs>
-  <g clip-path="url(#mask)">
-    <rect width="540" height="224" fill="url(#field)"/>
-    <ellipse cx="456" cy="118" rx="215" ry="204" fill="url(#light)"/>
-    <path d="m32 29-9 8 9 8m14-16 9 8-9 8m-4-20-6 24" stroke="#74deff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <path d="M495 46l17-17m-16 0h16v16" stroke="#74deff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <g font-family="Arial, Helvetica, sans-serif">
-      <text x="67" y="45" font-size="24" font-weight="700" fill="#f7f9ff">LatticeIR</text>
-      <text x="471" y="43" text-anchor="end" font-size="16.5" letter-spacing="1.2" font-family="Consolas, 'Liberation Mono', monospace" fill="#74deff">RUST  /  PTX</text>
-      <text x="26" y="115" font-size="50" font-weight="700" fill="#f6f9ff">2</text>
-      <path d="M76 98h42m-13-13 13 13-13 13" stroke="#74deff" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-      <text x="135" y="115" font-size="50" font-weight="700" fill="#74deff">1</text>
-      <text x="28" y="148" font-size="21" fill="#e8ecfd">GPU kernel launches</text>
-      <path d="M28 170H512" stroke="#356798" stroke-opacity=".82"/>
-      <text x="28" y="201" font-size="19" fill="#c7d0e7">FP32 rounding preserved on 29 shapes</text>
-    </g>
-    <g stroke-linecap="round" stroke-linejoin="round">
-      <path d="M382 90H398C419 90 420 113 440 113H474M382 137H398C419 137 420 113 440 113" fill="none" stroke="#74deff" stroke-width="2"/>
-      <path d="M452 107L459 113 452 119" stroke="#74deff" stroke-width="2.6" fill="none"/>
-      <g stroke="#74deff" fill="#173655" stroke-width="1.65"><rect x="357" y="74" width="32" height="32" rx="7"/><rect x="357" y="121" width="32" height="32" rx="7"/></g>
-      <path d="M366 90H380M373 83V97M367 131L379 143M379 131L367 143" stroke="#74deff" stroke-width="2.3"/>
-      <rect x="469" y="91" width="44" height="44" rx="10" fill="#74deff"/>
-      <path d="M477 108h10m-5-5v10m10 3 9 9m0-9-9 9" stroke="#0a233f" stroke-width="2.7"/>
-    </g>
-  </g>
-  <rect x=".85" y=".85" width="538.3" height="222.3" rx="18" stroke="#356798" stroke-width="1.7" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="246" viewBox="0 0 600 246" role="img" aria-labelledby="t d">
+<title id="t">LatticeIR</title><desc id="d">185M+ FP32 outputs checked Kernel fusion  ·  0 mismatches</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#081724"/><stop offset="1" stop-color="#060b17"/></linearGradient>
+<linearGradient id="edge" x2=".9" y2=".4"><stop stop-color="#259eff"/><stop offset=".5" stop-color="#f7fcff"/><stop offset="1" stop-color="#77e5ff"/></linearGradient>
+<linearGradient id="tile" x2="1" y2=".55"><stop stop-color="#103d7d"/><stop offset=".56" stop-color="#259eff" stop-opacity=".62"/><stop offset="1" stop-color="#103d7d"/></linearGradient>
+<linearGradient id="side" x2="1" y2=".35"><stop stop-color="#259eff" stop-opacity=".62"/><stop offset="1" stop-color="#103d7d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#259eff" stop-opacity=".32"/><stop offset="1" stop-color="#259eff" stop-opacity="0"/></radialGradient>
+<clipPath id="bounds"><rect width="600" height="246" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="600" height="246" fill="url(#bg)"/>
+<ellipse cx="475" cy="145" rx="211" ry="184" fill="url(#halo)"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f6f9ff">
+<text x="29" y="47" font-size="28" font-weight="700" letter-spacing="-.6">LatticeIR</text>
+<text x="535" y="43" text-anchor="end" font-size="16.5" font-family="Consolas,'Liberation Mono',monospace" letter-spacing="1.2" fill="#77e5ff">RUST   /   PTX</text>
+<path d="M551 45l16-16m-15 0h15v15" fill="none" stroke="#77e5ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="135" font-size="76" font-weight="700" letter-spacing="-3" fill="#77e5ff">185M+</text>
+<text x="30" y="171" font-size="25" letter-spacing="-.25">FP32 outputs checked</text>
+<text x="30" y="217" font-size="19.8" fill="#c0cfe3">Kernel fusion  ·  0 mismatches</text></g>
+<g transform="translate(0 13)"><g transform="translate(472 155)"><path d="M-91 0 0-40 91 0 91 5 0 45 -91 5Z" fill="url(#side)" stroke="#259eff" stroke-width="1"/><path d="M-91 0 0-40 91 0 0 40Z" stroke="url(#edge)" stroke-width="1.7" fill="url(#tile)"/><path d="M-79.625 -5l91 40M79.625 -5l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-68.25 -10l91 40M68.25 -10l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-56.875 -15l91 40M56.875 -15l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-45.5 -20l91 40M45.5 -20l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-34.125 -25l91 40M34.125 -25l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-22.75 -30l91 40M22.75 -30l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-11.375 -35l91 40M11.375 -35l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><circle r="3.1" fill="#efffff"/><path d="M-68.25 -10 0 20 45.5 0 0 -20 -22.75 -10 0 0 22.75 -10" fill="none" stroke="#77e5ff" stroke-width="1.7" stroke-linejoin="round"/><circle cx="0" cy="20" r="3" fill="#fff"/><circle cx="-68.25" cy="-10" r="2.6" fill="#eeffff"/></g><g transform="translate(472 123)"><path d="M-91 0 0-40 91 0 91 5 0 45 -91 5Z" fill="url(#side)" stroke="#259eff" stroke-width="1"/><path d="M-91 0 0-40 91 0 0 40Z" stroke="url(#edge)" stroke-width="1.7" fill="url(#tile)"/><path d="M-79.625 -5l91 40M79.625 -5l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-68.25 -10l91 40M68.25 -10l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-56.875 -15l91 40M56.875 -15l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-45.5 -20l91 40M45.5 -20l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-34.125 -25l91 40M34.125 -25l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-22.75 -30l91 40M22.75 -30l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-11.375 -35l91 40M11.375 -35l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><circle r="3.1" fill="#efffff"/><path d="M-68.25 -10 0 20 45.5 0 0 -20 -22.75 -10 0 0 22.75 -10" fill="none" stroke="#77e5ff" stroke-width="1.7" stroke-linejoin="round"/><circle cx="0" cy="20" r="3" fill="#fff"/><circle cx="-68.25" cy="-10" r="2.6" fill="#eeffff"/></g><g transform="translate(472 91)"><path d="M-91 0 0-40 91 0 91 5 0 45 -91 5Z" fill="url(#side)" stroke="#259eff" stroke-width="1"/><path d="M-91 0 0-40 91 0 0 40Z" stroke="url(#edge)" stroke-width="1.7" fill="url(#tile)"/><path d="M-79.625 -5l91 40M79.625 -5l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-68.25 -10l91 40M68.25 -10l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-56.875 -15l91 40M56.875 -15l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-45.5 -20l91 40M45.5 -20l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-34.125 -25l91 40M34.125 -25l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-22.75 -30l91 40M22.75 -30l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><path d="M-11.375 -35l91 40M11.375 -35l-91 40" stroke="#77e5ff" stroke-opacity=".35" stroke-width=".85"/><circle r="3.1" fill="#efffff"/><path d="M-68.25 -10 0 20 45.5 0 0 -20 -22.75 -10 0 0 22.75 -10" fill="none" stroke="#77e5ff" stroke-width="1.7" stroke-linejoin="round"/><circle cx="0" cy="20" r="3" fill="#fff"/><circle cx="-68.25" cy="-10" r="2.6" fill="#eeffff"/></g><path d="M472 111v65m-68-95v62m113-52v64" stroke="#87eeff" stroke-width="1.5" stroke-dasharray="4 4"/></g>
+</g>
+<rect x="1" y="1" width="598" height="244" rx="19" fill="none" stroke="#77e5ff" stroke-opacity=".39" stroke-width="2"/>
 </svg>
